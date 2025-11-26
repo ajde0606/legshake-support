@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LegShake Support & Privacy</title>
+  <style>
+    :root {
+      --primary: #1b1f3b;
+      --accent: #32a852;
+      --muted: #f5f7fb;
+      --text: #2e2e2e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--muted);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 1.1rem;
+    }
+
+    main {
+      max-width: 960px;
+      margin: -40px auto 0;
+      padding: 0 1rem 3rem;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 16px 40px rgba(27, 31, 59, 0.12);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin-bottom: 0.25rem;
+      color: #0f1429;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      margin: 0.5rem 0 1rem;
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(50, 168, 82, 0.12);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      background: #f0f7f2;
+      border: 1px solid #dcefe0;
+      padding: 1rem;
+      border-radius: 12px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      color: #5f6a86;
+      font-size: 0.9rem;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StopLegShaking Support &amp; Privacy</h1>
+    <p>Resources to help you get the most from the app and understand how we protect your data.</p>
+  </header>
+
+  <main>
+    <section>
+      <span class="pill">Support</span>
+      <h2>How we can help</h2>
+      <p>If you are experiencing issues or have questions, we are here to assist. Start with the quick tips below or reach out directly.</p>
+      <div class="card-grid">
+        <div>
+          <h3>Common fixes</h3>
+          <ul>
+            <li>Make sure you have allowed motion &amp; notification permissions.</li>
+            <li>Keep your device on a stable surface or pocket for best detection.</li>
+            <li>Check Do Not Disturb or Focus settings that may silence alerts.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact us</h3>
+          <div class="contact">
+            <div><strong>Email:</strong> <a href="mailto:support@stoplegshaking.app">support@stoplegshaking.app</a></div>
+            <div><strong>Response time:</strong> within 2 business days</div>
+            <div><strong>Details to include:</strong> device model, iOS version, and a short description of the issue.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <span class="pill">Privacy</span>
+      <h2>Your data, protected</h2>
+      <p>We designed StopLegShaking to minimize personal data collection. The points below summarize how the app handles your information.</p>
+      <ul>
+        <li><strong>Data we collect:</strong> Session statistics (shake counts and timestamps) stored locally on your device to help you track progress.</li>
+        <li><strong>Data we do not collect:</strong> No personal identifiers, location data, or analytics are transmitted off your device.</li>
+        <li><strong>Notifications:</strong> Alerts are generated locally based on your activity and settings.</li>
+        <li><strong>Third parties:</strong> We do not share or sell your data to third parties.</li>
+        <li><strong>Data control:</strong> You can delete session data at any time by removing the app, which clears all locally stored records.</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="pill">Safety</span>
+      <h2>Responsible use</h2>
+      <p>StopLegShaking is a wellness aid, not a medical device. If you experience persistent discomfort or involuntary movement, consult a healthcare professional.</p>
+    </section>
+
+    <div class="footer">
+      Updated: July 2024 &bull; StopLegShaking
+    </div>
+  </main>
+</body>
+</html>
